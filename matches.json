@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:36:38.081896+00:00",
+  "updated_at": "2026-11-29T14:37:36.285336+00:00",
   "season": "2026/27",
   "league": "АПЛ",
   "source": "https://api.football-data.org/v4/competitions/PL/matches",
@@ -7,24 +7,6 @@
   "statistics_verified": false,
   "note": "Real schedule/scores only. xG, shots, corners and injury reports are NOT retrieved.",
   "matches": [
-    {
-      "id": 560658,
-      "date": "2026-11-27T20:00:00Z",
-      "home": "Nottingham",
-      "away": "Chelsea",
-      "home_id": 351,
-      "away_id": 61,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 12,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        3,
-        2
-      ]
-    },
     {
       "id": 560652,
       "date": "2026-11-28T15:00:00Z",
@@ -76,10 +58,14 @@
       "away_id": 64,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "source": "football-data.org",
-      "statistics_verified": false
+      "statistics_verified": false,
+      "actual": [
+        1,
+        1
+      ]
     },
     {
       "id": 560657,
@@ -90,7 +76,7 @@
       "away_id": 1044,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 12,
       "source": "football-data.org",
       "statistics_verified": false
@@ -104,7 +90,7 @@
       "away_id": 67,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 12,
       "source": "football-data.org",
       "statistics_verified": false
@@ -118,7 +104,7 @@
       "away_id": 73,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 12,
       "source": "football-data.org",
       "statistics_verified": false
@@ -132,7 +118,7 @@
       "away_id": 322,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 12,
       "source": "football-data.org",
       "statistics_verified": false
@@ -428,6 +414,20 @@
       "season": "2026/27",
       "status": "TIMED",
       "matchday": 14,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560686,
+      "date": "2026-12-12T15:00:00Z",
+      "home": "Ipswich Town",
+      "away": "Newcastle",
+      "home_id": 349,
+      "away_id": 67,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 15,
       "source": "football-data.org",
       "statistics_verified": false
     }
