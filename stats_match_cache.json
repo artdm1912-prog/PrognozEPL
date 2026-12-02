@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2026-11-30T17:31:22.776819+00:00",
+  "updated_at": "2026-12-02T00:31:55.641359+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -3838,6 +3838,38 @@
         "corners": [
           6,
           3
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1016215598": {
+      "id": 1016215598,
+      "date": "2026-12-01 20:00:00",
+      "home_id": 209,
+      "away_id": 191,
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "goals": [
+        2,
+        0
+      ],
+      "stats": {
+        "xg": [
+          2.2,
+          1.37
+        ],
+        "shots": [
+          21,
+          13
+        ],
+        "shots_on_target": [
+          8,
+          2
+        ],
+        "corners": [
+          4,
+          7
         ]
       },
       "source": "footballdata.io",
