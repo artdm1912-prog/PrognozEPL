@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2026-12-06T14:45:16.419587+00:00",
+  "updated_at": "2026-12-07T17:39:28.339729+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -4382,6 +4382,102 @@
         "corners": [
           7,
           4
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1012345029": {
+      "id": 1012345029,
+      "date": "2026-12-06 14:00:00",
+      "home_id": 128,
+      "away_id": 146,
+      "home": "Everton",
+      "away": "Fulham",
+      "goals": [
+        2,
+        2
+      ],
+      "stats": {
+        "xg": [
+          2.13,
+          1.62
+        ],
+        "shots": [
+          20,
+          15
+        ],
+        "shots_on_target": [
+          6,
+          6
+        ],
+        "corners": [
+          11,
+          5
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1032017343": {
+      "id": 1032017343,
+      "date": "2026-12-06 14:00:00",
+      "home_id": 141,
+      "away_id": 140,
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "goals": [
+        0,
+        1
+      ],
+      "stats": {
+        "xg": [
+          1.99,
+          0.7
+        ],
+        "shots": [
+          19,
+          5
+        ],
+        "shots_on_target": [
+          3,
+          3
+        ],
+        "corners": [
+          16,
+          0
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1091825605": {
+      "id": 1091825605,
+      "date": "2026-12-06 16:30:00",
+      "home_id": 86,
+      "away_id": 57,
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "goals": [
+        1,
+        1
+      ],
+      "stats": {
+        "xg": [
+          1.37,
+          1.33
+        ],
+        "shots": [
+          13,
+          10
+        ],
+        "shots_on_target": [
+          4,
+          4
+        ],
+        "corners": [
+          3,
+          3
         ]
       },
       "source": "footballdata.io",
