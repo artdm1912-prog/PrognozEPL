@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:30:08.876876+00:00",
+  "updated_at": "2026-12-12T21:07:59.012078+00:00",
   "season": "2026/27",
   "league": "АПЛ",
   "source": "https://api.football-data.org/v4/competitions/PL/matches",
@@ -16,10 +16,14 @@
       "away_id": 67,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "source": "football-data.org",
-      "statistics_verified": false
+      "statistics_verified": false,
+      "actual": [
+        0,
+        3
+      ]
     },
     {
       "id": 560690,
@@ -30,10 +34,14 @@
       "away_id": 341,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "source": "football-data.org",
-      "statistics_verified": false
+      "statistics_verified": false,
+      "actual": [
+        0,
+        0
+      ]
     },
     {
       "id": 560691,
@@ -44,10 +52,14 @@
       "away_id": 402,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "source": "football-data.org",
-      "statistics_verified": false
+      "statistics_verified": false,
+      "actual": [
+        0,
+        2
+      ]
     },
     {
       "id": 560689,
@@ -58,10 +70,14 @@
       "away_id": 61,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "source": "football-data.org",
-      "statistics_verified": false
+      "statistics_verified": false,
+      "actual": [
+        3,
+        3
+      ]
     },
     {
       "id": 560682,
