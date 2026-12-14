@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2026-12-13T20:28:19.203952+00:00",
+  "updated_at": "2026-12-14T23:38:11.320191+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -4734,6 +4734,70 @@
         "corners": [
           4,
           6
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "740745778": {
+      "id": 740745778,
+      "date": "2026-12-13 19:00:00",
+      "home_id": 127,
+      "away_id": 133,
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "goals": [
+        2,
+        1
+      ],
+      "stats": {
+        "xg": [
+          0.99,
+          2.63
+        ],
+        "shots": [
+          9,
+          25
+        ],
+        "shots_on_target": [
+          4,
+          8
+        ],
+        "corners": [
+          0,
+          10
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1002184556": {
+      "id": 1002184556,
+      "date": "2026-12-14 20:00:00",
+      "home_id": 134,
+      "away_id": 86,
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "goals": [
+        2,
+        0
+      ],
+      "stats": {
+        "xg": [
+          1.17,
+          2.32
+        ],
+        "shots": [
+          11,
+          21
+        ],
+        "shots_on_target": [
+          5,
+          6
+        ],
+        "corners": [
+          5,
+          12
         ]
       },
       "source": "footballdata.io",
