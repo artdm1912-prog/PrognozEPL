@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2026-12-20T11:16:07.783499+00:00",
+  "updated_at": "2026-12-21T13:38:26.223697+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -4958,6 +4958,134 @@
         "corners": [
           7,
           5
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1002184551": {
+      "id": 1002184551,
+      "date": "2026-12-20 14:00:00",
+      "home_id": 140,
+      "away_id": 127,
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "goals": [
+        2,
+        2
+      ],
+      "stats": {
+        "xg": [
+          1.72,
+          0.96
+        ],
+        "shots": [
+          16,
+          7
+        ],
+        "shots_on_target": [
+          5,
+          4
+        ],
+        "corners": [
+          7,
+          2
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1008020911": {
+      "id": 1008020911,
+      "date": "2026-12-20 14:00:00",
+      "home_id": 182,
+      "away_id": 128,
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "goals": [
+        2,
+        1
+      ],
+      "stats": {
+        "xg": [
+          1.87,
+          1.06
+        ],
+        "shots": [
+          18,
+          8
+        ],
+        "shots_on_target": [
+          5,
+          3
+        ],
+        "corners": [
+          4,
+          3
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1012345005": {
+      "id": 1012345005,
+      "date": "2026-12-20 14:00:00",
+      "home_id": 180,
+      "away_id": 191,
+      "home": "Brighton &amp; Hove Albion",
+      "away": "Ipswich Town",
+      "goals": [
+        4,
+        0
+      ],
+      "stats": {
+        "xg": [
+          2.91,
+          0.91
+        ],
+        "shots": [
+          26,
+          6
+        ],
+        "shots_on_target": [
+          10,
+          4
+        ],
+        "corners": [
+          12,
+          1
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "740745793": {
+      "id": 740745793,
+      "date": "2026-12-20 16:30:00",
+      "home_id": 57,
+      "away_id": 133,
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "goals": [
+        3,
+        2
+      ],
+      "stats": {
+        "xg": [
+          1.42,
+          1.76
+        ],
+        "shots": [
+          11,
+          16
+        ],
+        "shots_on_target": [
+          6,
+          6
+        ],
+        "corners": [
+          4,
+          6
         ]
       },
       "source": "footballdata.io",
