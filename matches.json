@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:38:27.155763+00:00",
+  "updated_at": "2026-12-22T13:01:29.707181+00:00",
   "season": "2026/27",
   "league": "АПЛ",
   "source": "https://api.football-data.org/v4/competitions/PL/matches",
@@ -7,78 +7,6 @@
   "statistics_verified": false,
   "note": "Real schedule/scores only. xG, shots, corners and injury reports are NOT retrieved.",
   "matches": [
-    {
-      "id": 560693,
-      "date": "2026-12-20T14:00:00Z",
-      "home": "Brighton Hove",
-      "away": "Ipswich Town",
-      "home_id": 397,
-      "away_id": 349,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 16,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        4,
-        0
-      ]
-    },
-    {
-      "id": 560694,
-      "date": "2026-12-20T14:00:00Z",
-      "home": "Nottingham",
-      "away": "Everton",
-      "home_id": 351,
-      "away_id": 62,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 16,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        2,
-        1
-      ]
-    },
-    {
-      "id": 560697,
-      "date": "2026-12-20T14:00:00Z",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "home_id": 71,
-      "away_id": 354,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 16,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        2,
-        2
-      ]
-    },
-    {
-      "id": 560699,
-      "date": "2026-12-20T16:30:00Z",
-      "home": "Arsenal",
-      "away": "Man United",
-      "home_id": 57,
-      "away_id": 66,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 16,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        3,
-        2
-      ]
-    },
     {
       "id": 560701,
       "date": "2026-12-21T20:00:00Z",
@@ -88,10 +16,14 @@
       "away_id": 58,
       "league": "АПЛ",
       "season": "2026/27",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "source": "football-data.org",
-      "statistics_verified": false
+      "statistics_verified": false,
+      "actual": [
+        0,
+        2
+      ]
     },
     {
       "id": 560702,
@@ -436,6 +368,62 @@
       "away": "Hull City",
       "home_id": 71,
       "away_id": 322,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 19,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560727,
+      "date": "2027-01-02T15:00:00Z",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "home_id": 64,
+      "away_id": 1076,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 19,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560729,
+      "date": "2027-01-02T15:00:00Z",
+      "home": "Nottingham",
+      "away": "Fulham",
+      "home_id": 351,
+      "away_id": 63,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 19,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560722,
+      "date": "2027-01-02T17:30:00Z",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "home_id": 1044,
+      "away_id": 58,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 19,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560728,
+      "date": "2027-01-03T14:00:00Z",
+      "home": "Chelsea",
+      "away": "Newcastle",
+      "home_id": 61,
+      "away_id": 67,
       "league": "АПЛ",
       "season": "2026/27",
       "status": "TIMED",
