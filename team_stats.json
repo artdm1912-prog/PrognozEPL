@@ -2,8 +2,8 @@
   "season": "2026/27",
   "league": "АПЛ",
   "source": "footballdata.io",
-  "source_matches": 160,
-  "updated_at": "2026-12-26T11:59:40.988919+00:00",
+  "source_matches": 167,
+  "updated_at": "2026-12-27T12:12:07.468947+00:00",
   "teams": {
     "57": {
       "id": 57,
@@ -298,75 +298,75 @@
     "134": {
       "id": 134,
       "name": "Hull City",
-      "played": 16,
-      "home_played": 8,
+      "played": 17,
+      "home_played": 9,
       "away_played": 8,
       "totals": {
         "goals": {
-          "for": 22,
-          "against": 17
+          "for": 23,
+          "against": 18
         },
         "xg": {
-          "for": 17.790000000000003,
-          "against": 29.26
+          "for": 18.990000000000002,
+          "against": 31.73
         },
         "shots": {
-          "for": 163,
-          "against": 257
+          "for": 174,
+          "against": 278
         },
         "shots_on_target": {
-          "for": 60,
-          "against": 88
+          "for": 63,
+          "against": 95
         },
         "corners": {
-          "for": 68,
-          "against": 102
+          "for": 70,
+          "against": 110
         }
       },
       "home": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
-            "for": 12,
-            "against": 6
+            "for": 13,
+            "against": 7
           },
           "xg": {
-            "for": 9.95,
-            "against": 14.29
+            "for": 11.149999999999999,
+            "against": 16.759999999999998
           },
           "shots": {
-            "for": 88,
-            "against": 126
+            "for": 99,
+            "against": 147
           },
           "shots_on_target": {
-            "for": 34,
-            "against": 40
+            "for": 37,
+            "against": 47
           },
           "corners": {
-            "for": 38,
-            "against": 43
+            "for": 40,
+            "against": 51
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.5,
-            "against": 0.75
+            "for": 1.4444,
+            "against": 0.7778
           },
           "xg": {
-            "for": 1.2437,
-            "against": 1.7862
+            "for": 1.2389,
+            "against": 1.8622
           },
           "shots": {
             "for": 11.0,
-            "against": 15.75
+            "against": 16.3333
           },
           "shots_on_target": {
-            "for": 4.25,
-            "against": 5.0
+            "for": 4.1111,
+            "against": 5.2222
           },
           "corners": {
-            "for": 4.75,
-            "against": 5.375
+            "for": 4.4444,
+            "against": 5.6667
           }
         }
       },
@@ -419,24 +419,24 @@
       },
       "per_match": {
         "goals": {
-          "for": 1.375,
-          "against": 1.0625
+          "for": 1.3529,
+          "against": 1.0588
         },
         "xg": {
-          "for": 1.1119,
-          "against": 1.8288
+          "for": 1.1171,
+          "against": 1.8665
         },
         "shots": {
-          "for": 10.1875,
-          "against": 16.0625
+          "for": 10.2353,
+          "against": 16.3529
         },
         "shots_on_target": {
-          "for": 3.75,
-          "against": 5.5
+          "for": 3.7059,
+          "against": 5.5882
         },
         "corners": {
-          "for": 4.25,
-          "against": 6.375
+          "for": 4.1176,
+          "against": 6.4706
         }
       }
     },
@@ -588,75 +588,75 @@
     "128": {
       "id": 128,
       "name": "Everton",
-      "played": 16,
-      "home_played": 7,
+      "played": 17,
+      "home_played": 8,
       "away_played": 9,
       "totals": {
         "goals": {
           "for": 18,
-          "against": 23
+          "against": 25
         },
         "xg": {
-          "for": 24.27,
-          "against": 27.189999999999998
+          "for": 26.2,
+          "against": 28.519999999999996
         },
         "shots": {
-          "for": 215,
-          "against": 255
+          "for": 233,
+          "against": 266
         },
         "shots_on_target": {
-          "for": 71,
-          "against": 71
+          "for": 73,
+          "against": 76
         },
         "corners": {
-          "for": 80,
-          "against": 88
+          "for": 91,
+          "against": 92
         }
       },
       "home": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
             "for": 11,
-            "against": 8
+            "against": 10
           },
           "xg": {
-            "for": 12.36,
-            "against": 11.370000000000001
+            "for": 14.29,
+            "against": 12.700000000000001
           },
           "shots": {
-            "for": 111,
-            "against": 107
+            "for": 129,
+            "against": 118
           },
           "shots_on_target": {
-            "for": 35,
-            "against": 31
+            "for": 37,
+            "against": 36
           },
           "corners": {
-            "for": 35,
-            "against": 30
+            "for": 46,
+            "against": 34
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.5714,
-            "against": 1.1429
+            "for": 1.375,
+            "against": 1.25
           },
           "xg": {
-            "for": 1.7657,
-            "against": 1.6243
+            "for": 1.7862,
+            "against": 1.5875
           },
           "shots": {
-            "for": 15.8571,
-            "against": 15.2857
+            "for": 16.125,
+            "against": 14.75
           },
           "shots_on_target": {
-            "for": 5.0,
-            "against": 4.4286
+            "for": 4.625,
+            "against": 4.5
           },
           "corners": {
-            "for": 5.0,
-            "against": 4.2857
+            "for": 5.75,
+            "against": 4.25
           }
         }
       },
@@ -709,24 +709,24 @@
       },
       "per_match": {
         "goals": {
-          "for": 1.125,
-          "against": 1.4375
+          "for": 1.0588,
+          "against": 1.4706
         },
         "xg": {
-          "for": 1.5169,
-          "against": 1.6994
+          "for": 1.5412,
+          "against": 1.6776
         },
         "shots": {
-          "for": 13.4375,
-          "against": 15.9375
+          "for": 13.7059,
+          "against": 15.6471
         },
         "shots_on_target": {
-          "for": 4.4375,
-          "against": 4.4375
+          "for": 4.2941,
+          "against": 4.4706
         },
         "corners": {
-          "for": 5.0,
-          "against": 5.5
+          "for": 5.3529,
+          "against": 5.4118
         }
       }
     },
@@ -1023,29 +1023,29 @@
     "193": {
       "id": 193,
       "name": "Leeds United",
-      "played": 16,
+      "played": 17,
       "home_played": 8,
-      "away_played": 8,
+      "away_played": 9,
       "totals": {
         "goals": {
           "for": 22,
-          "against": 12
+          "against": 14
         },
         "xg": {
-          "for": 22.679999999999996,
-          "against": 21.919999999999998
+          "for": 23.819999999999997,
+          "against": 23.83
         },
         "shots": {
-          "for": 211,
-          "against": 194
+          "for": 220,
+          "against": 213
         },
         "shots_on_target": {
-          "for": 63,
-          "against": 62
+          "for": 67,
+          "against": 68
         },
         "corners": {
-          "for": 70,
-          "against": 64
+          "for": 75,
+          "against": 69
         }
       },
       "home": {
@@ -1096,80 +1096,80 @@
         }
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
             "for": 7,
-            "against": 8
+            "against": 10
           },
           "xg": {
-            "for": 10.45,
-            "against": 12.48
+            "for": 11.59,
+            "against": 14.39
           },
           "shots": {
-            "for": 95,
-            "against": 114
+            "for": 104,
+            "against": 133
           },
           "shots_on_target": {
-            "for": 28,
-            "against": 35
+            "for": 32,
+            "against": 41
           },
           "corners": {
-            "for": 31,
-            "against": 37
+            "for": 36,
+            "against": 42
           }
         },
         "per_match": {
           "goals": {
-            "for": 0.875,
-            "against": 1.0
+            "for": 0.7778,
+            "against": 1.1111
           },
           "xg": {
-            "for": 1.3062,
-            "against": 1.56
+            "for": 1.2878,
+            "against": 1.5989
           },
           "shots": {
-            "for": 11.875,
-            "against": 14.25
+            "for": 11.5556,
+            "against": 14.7778
           },
           "shots_on_target": {
-            "for": 3.5,
-            "against": 4.375
+            "for": 3.5556,
+            "against": 4.5556
           },
           "corners": {
-            "for": 3.875,
-            "against": 4.625
+            "for": 4.0,
+            "against": 4.6667
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 1.375,
-          "against": 0.75
+          "for": 1.2941,
+          "against": 0.8235
         },
         "xg": {
-          "for": 1.4175,
-          "against": 1.37
+          "for": 1.4012,
+          "against": 1.4018
         },
         "shots": {
-          "for": 13.1875,
-          "against": 12.125
+          "for": 12.9412,
+          "against": 12.5294
         },
         "shots_on_target": {
-          "for": 3.9375,
-          "against": 3.875
+          "for": 3.9412,
+          "against": 4.0
         },
         "corners": {
-          "for": 4.375,
-          "against": 4.0
+          "for": 4.4118,
+          "against": 4.0588
         }
       }
     },
     "191": {
       "id": 191,
       "name": "Ipswich Town",
-      "played": 16,
-      "home_played": 7,
+      "played": 17,
+      "home_played": 8,
       "away_played": 9,
       "totals": {
         "goals": {
@@ -1177,66 +1177,66 @@
           "against": 35
         },
         "xg": {
-          "for": 19.470000000000002,
-          "against": 29.33
+          "for": 20.580000000000002,
+          "against": 30.659999999999997
         },
         "shots": {
-          "for": 173,
-          "against": 267
+          "for": 184,
+          "against": 281
         },
         "shots_on_target": {
-          "for": 56,
-          "against": 93
+          "for": 57,
+          "against": 94
         },
         "corners": {
-          "for": 53,
-          "against": 89
+          "for": 55,
+          "against": 92
         }
       },
       "home": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
             "for": 8,
             "against": 12
           },
           "xg": {
-            "for": 8.86,
-            "against": 11.139999999999999
+            "for": 9.969999999999999,
+            "against": 12.469999999999999
           },
           "shots": {
-            "for": 80,
-            "against": 99
+            "for": 91,
+            "against": 113
           },
           "shots_on_target": {
-            "for": 25,
-            "against": 36
+            "for": 26,
+            "against": 37
           },
           "corners": {
-            "for": 20,
-            "against": 36
+            "for": 22,
+            "against": 39
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.1429,
-            "against": 1.7143
+            "for": 1.0,
+            "against": 1.5
           },
           "xg": {
-            "for": 1.2657,
-            "against": 1.5914
+            "for": 1.2462,
+            "against": 1.5587
           },
           "shots": {
-            "for": 11.4286,
-            "against": 14.1429
+            "for": 11.375,
+            "against": 14.125
           },
           "shots_on_target": {
-            "for": 3.5714,
-            "against": 5.1429
+            "for": 3.25,
+            "against": 4.625
           },
           "corners": {
-            "for": 2.8571,
-            "against": 5.1429
+            "for": 2.75,
+            "against": 4.875
           }
         }
       },
@@ -1289,53 +1289,53 @@
       },
       "per_match": {
         "goals": {
-          "for": 1.125,
-          "against": 2.1875
+          "for": 1.0588,
+          "against": 2.0588
         },
         "xg": {
-          "for": 1.2169,
-          "against": 1.8331
+          "for": 1.2106,
+          "against": 1.8035
         },
         "shots": {
-          "for": 10.8125,
-          "against": 16.6875
+          "for": 10.8235,
+          "against": 16.5294
         },
         "shots_on_target": {
-          "for": 3.5,
-          "against": 5.8125
+          "for": 3.3529,
+          "against": 5.5294
         },
         "corners": {
-          "for": 3.3125,
-          "against": 5.5625
+          "for": 3.2353,
+          "against": 5.4118
         }
       }
     },
     "140": {
       "id": 140,
       "name": "Sunderland",
-      "played": 16,
+      "played": 17,
       "home_played": 8,
-      "away_played": 8,
+      "away_played": 9,
       "totals": {
         "goals": {
-          "for": 14,
+          "for": 16,
           "against": 25
         },
         "xg": {
-          "for": 19.49,
-          "against": 25.720000000000002
+          "for": 20.82,
+          "against": 27.650000000000002
         },
         "shots": {
-          "for": 180,
-          "against": 229
+          "for": 191,
+          "against": 247
         },
         "shots_on_target": {
-          "for": 51,
-          "against": 68
+          "for": 56,
+          "against": 70
         },
         "corners": {
-          "for": 55,
-          "against": 82
+          "for": 59,
+          "against": 93
         }
       },
       "home": {
@@ -1386,101 +1386,101 @@
         }
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
-            "for": 8,
+            "for": 10,
             "against": 15
           },
           "xg": {
-            "for": 9.37,
-            "against": 15.44
+            "for": 10.7,
+            "against": 17.37
           },
           "shots": {
-            "for": 84,
-            "against": 144
+            "for": 95,
+            "against": 162
           },
           "shots_on_target": {
-            "for": 26,
-            "against": 38
+            "for": 31,
+            "against": 40
           },
           "corners": {
-            "for": 24,
-            "against": 55
+            "for": 28,
+            "against": 66
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.0,
-            "against": 1.875
+            "for": 1.1111,
+            "against": 1.6667
           },
           "xg": {
-            "for": 1.1712,
+            "for": 1.1889,
             "against": 1.93
           },
           "shots": {
-            "for": 10.5,
+            "for": 10.5556,
             "against": 18.0
           },
           "shots_on_target": {
-            "for": 3.25,
-            "against": 4.75
+            "for": 3.4444,
+            "against": 4.4444
           },
           "corners": {
-            "for": 3.0,
-            "against": 6.875
+            "for": 3.1111,
+            "against": 7.3333
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 0.875,
-          "against": 1.5625
+          "for": 0.9412,
+          "against": 1.4706
         },
         "xg": {
-          "for": 1.2181,
-          "against": 1.6075
+          "for": 1.2247,
+          "against": 1.6265
         },
         "shots": {
-          "for": 11.25,
-          "against": 14.3125
+          "for": 11.2353,
+          "against": 14.5294
         },
         "shots_on_target": {
-          "for": 3.1875,
-          "against": 4.25
+          "for": 3.2941,
+          "against": 4.1176
         },
         "corners": {
-          "for": 3.4375,
-          "against": 5.125
+          "for": 3.4706,
+          "against": 5.4706
         }
       }
     },
     "189": {
       "id": 189,
       "name": "Brentford",
-      "played": 16,
+      "played": 17,
       "home_played": 9,
-      "away_played": 7,
+      "away_played": 8,
       "totals": {
         "goals": {
           "for": 29,
           "against": 17
         },
         "xg": {
-          "for": 23.68,
-          "against": 28.280000000000005
+          "for": 25.009999999999998,
+          "against": 29.390000000000004
         },
         "shots": {
-          "for": 220,
-          "against": 261
+          "for": 234,
+          "against": 272
         },
         "shots_on_target": {
-          "for": 62,
-          "against": 84
+          "for": 63,
+          "against": 85
         },
         "corners": {
-          "for": 65,
-          "against": 84
+          "for": 68,
+          "against": 86
         }
       },
       "home": {
@@ -1531,147 +1531,147 @@
         }
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
             "for": 12,
             "against": 8
           },
           "xg": {
-            "for": 9.63,
-            "against": 13.969999999999999
+            "for": 10.96,
+            "against": 15.079999999999998
           },
           "shots": {
-            "for": 88,
-            "against": 133
+            "for": 102,
+            "against": 144
           },
           "shots_on_target": {
-            "for": 25,
-            "against": 42
+            "for": 26,
+            "against": 43
           },
           "corners": {
-            "for": 25,
-            "against": 34
+            "for": 28,
+            "against": 36
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.7143,
-            "against": 1.1429
+            "for": 1.5,
+            "against": 1.0
           },
           "xg": {
-            "for": 1.3757,
-            "against": 1.9957
+            "for": 1.37,
+            "against": 1.885
           },
           "shots": {
-            "for": 12.5714,
-            "against": 19.0
+            "for": 12.75,
+            "against": 18.0
           },
           "shots_on_target": {
-            "for": 3.5714,
-            "against": 6.0
+            "for": 3.25,
+            "against": 5.375
           },
           "corners": {
-            "for": 3.5714,
-            "against": 4.8571
+            "for": 3.5,
+            "against": 4.5
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 1.8125,
-          "against": 1.0625
+          "for": 1.7059,
+          "against": 1.0
         },
         "xg": {
-          "for": 1.48,
-          "against": 1.7675
+          "for": 1.4712,
+          "against": 1.7288
         },
         "shots": {
-          "for": 13.75,
-          "against": 16.3125
+          "for": 13.7647,
+          "against": 16.0
         },
         "shots_on_target": {
-          "for": 3.875,
-          "against": 5.25
+          "for": 3.7059,
+          "against": 5.0
         },
         "corners": {
-          "for": 4.0625,
-          "against": 5.25
+          "for": 4.0,
+          "against": 5.0588
         }
       }
     },
     "86": {
       "id": 86,
       "name": "Tottenham Hotspur",
-      "played": 16,
-      "home_played": 8,
+      "played": 17,
+      "home_played": 9,
       "away_played": 8,
       "totals": {
         "goals": {
-          "for": 17,
+          "for": 18,
           "against": 17
         },
         "xg": {
-          "for": 28.28,
-          "against": 20.760000000000005
+          "for": 29.740000000000002,
+          "against": 22.110000000000007
         },
         "shots": {
-          "for": 247,
-          "against": 195
+          "for": 261,
+          "against": 206
         },
         "shots_on_target": {
-          "for": 74,
-          "against": 59
+          "for": 78,
+          "against": 62
         },
         "corners": {
-          "for": 113,
-          "against": 64
+          "for": 118,
+          "against": 68
         }
       },
       "home": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
-            "for": 11,
+            "for": 12,
             "against": 8
           },
           "xg": {
-            "for": 15.799999999999997,
-            "against": 8.940000000000001
+            "for": 17.259999999999998,
+            "against": 10.290000000000001
           },
           "shots": {
-            "for": 143,
-            "against": 83
+            "for": 157,
+            "against": 94
           },
           "shots_on_target": {
-            "for": 42,
-            "against": 24
+            "for": 46,
+            "against": 27
           },
           "corners": {
-            "for": 64,
-            "against": 28
+            "for": 69,
+            "against": 32
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.375,
-            "against": 1.0
+            "for": 1.3333,
+            "against": 0.8889
           },
           "xg": {
-            "for": 1.975,
-            "against": 1.1175
+            "for": 1.9178,
+            "against": 1.1433
           },
           "shots": {
-            "for": 17.875,
-            "against": 10.375
+            "for": 17.4444,
+            "against": 10.4444
           },
           "shots_on_target": {
-            "for": 5.25,
+            "for": 5.1111,
             "against": 3.0
           },
           "corners": {
-            "for": 8.0,
-            "against": 3.5
+            "for": 7.6667,
+            "against": 3.5556
           }
         }
       },
@@ -1724,23 +1724,23 @@
       },
       "per_match": {
         "goals": {
-          "for": 1.0625,
-          "against": 1.0625
+          "for": 1.0588,
+          "against": 1.0
         },
         "xg": {
-          "for": 1.7675,
-          "against": 1.2975
+          "for": 1.7494,
+          "against": 1.3006
         },
         "shots": {
-          "for": 15.4375,
-          "against": 12.1875
+          "for": 15.3529,
+          "against": 12.1176
         },
         "shots_on_target": {
-          "for": 4.625,
-          "against": 3.6875
+          "for": 4.5882,
+          "against": 3.6471
         },
         "corners": {
-          "for": 7.0625,
+          "for": 6.9412,
           "against": 4.0
         }
       }
@@ -1748,29 +1748,29 @@
     "87": {
       "id": 87,
       "name": "Manchester City",
-      "played": 16,
+      "played": 17,
       "home_played": 9,
-      "away_played": 7,
+      "away_played": 8,
       "totals": {
         "goals": {
-          "for": 33,
-          "against": 21
+          "for": 35,
+          "against": 22
         },
         "xg": {
-          "for": 27.929999999999996,
-          "against": 17.440000000000005
+          "for": 29.419999999999995,
+          "against": 18.990000000000006
         },
         "shots": {
-          "for": 248,
-          "against": 160
+          "for": 260,
+          "against": 172
         },
         "shots_on_target": {
-          "for": 83,
-          "against": 60
+          "for": 89,
+          "against": 65
         },
         "corners": {
-          "for": 99,
-          "against": 71
+          "for": 103,
+          "against": 77
         }
       },
       "home": {
@@ -1821,101 +1821,101 @@
         }
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
-            "for": 13,
-            "against": 9
+            "for": 15,
+            "against": 10
           },
           "xg": {
-            "for": 11.729999999999999,
-            "against": 9.0
+            "for": 13.219999999999999,
+            "against": 10.55
           },
           "shots": {
-            "for": 98,
-            "against": 84
+            "for": 110,
+            "against": 96
           },
           "shots_on_target": {
-            "for": 38,
-            "against": 26
+            "for": 44,
+            "against": 31
           },
           "corners": {
-            "for": 40,
-            "against": 33
+            "for": 44,
+            "against": 39
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.8571,
-            "against": 1.2857
+            "for": 1.875,
+            "against": 1.25
           },
           "xg": {
-            "for": 1.6757,
-            "against": 1.2857
+            "for": 1.6525,
+            "against": 1.3188
           },
           "shots": {
-            "for": 14.0,
+            "for": 13.75,
             "against": 12.0
           },
           "shots_on_target": {
-            "for": 5.4286,
-            "against": 3.7143
+            "for": 5.5,
+            "against": 3.875
           },
           "corners": {
-            "for": 5.7143,
-            "against": 4.7143
+            "for": 5.5,
+            "against": 4.875
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 2.0625,
-          "against": 1.3125
+          "for": 2.0588,
+          "against": 1.2941
         },
         "xg": {
-          "for": 1.7456,
-          "against": 1.09
+          "for": 1.7306,
+          "against": 1.1171
         },
         "shots": {
-          "for": 15.5,
-          "against": 10.0
+          "for": 15.2941,
+          "against": 10.1176
         },
         "shots_on_target": {
-          "for": 5.1875,
-          "against": 3.75
+          "for": 5.2353,
+          "against": 3.8235
         },
         "corners": {
-          "for": 6.1875,
-          "against": 4.4375
+          "for": 6.0588,
+          "against": 4.5294
         }
       }
     },
     "132": {
       "id": 132,
       "name": "AFC Bournemouth",
-      "played": 16,
+      "played": 17,
       "home_played": 9,
-      "away_played": 7,
+      "away_played": 8,
       "totals": {
         "goals": {
           "for": 22,
-          "against": 22
+          "against": 23
         },
         "xg": {
-          "for": 27.19,
-          "against": 19.96
+          "for": 28.540000000000003,
+          "against": 21.42
         },
         "shots": {
-          "for": 249,
-          "against": 171
+          "for": 260,
+          "against": 185
         },
         "shots_on_target": {
-          "for": 85,
-          "against": 57
+          "for": 88,
+          "against": 61
         },
         "corners": {
-          "for": 90,
-          "against": 62
+          "for": 94,
+          "against": 67
         }
       },
       "home": {
@@ -1966,101 +1966,101 @@
         }
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
             "for": 12,
-            "against": 15
+            "against": 16
           },
           "xg": {
-            "for": 9.469999999999999,
-            "against": 9.68
+            "for": 10.819999999999999,
+            "against": 11.14
           },
           "shots": {
-            "for": 85,
-            "against": 78
+            "for": 96,
+            "against": 92
           },
           "shots_on_target": {
-            "for": 30,
-            "against": 33
+            "for": 33,
+            "against": 37
           },
           "corners": {
-            "for": 32,
-            "against": 28
+            "for": 36,
+            "against": 33
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.7143,
-            "against": 2.1429
+            "for": 1.5,
+            "against": 2.0
           },
           "xg": {
-            "for": 1.3529,
-            "against": 1.3829
+            "for": 1.3525,
+            "against": 1.3925
           },
           "shots": {
-            "for": 12.1429,
-            "against": 11.1429
+            "for": 12.0,
+            "against": 11.5
           },
           "shots_on_target": {
-            "for": 4.2857,
-            "against": 4.7143
+            "for": 4.125,
+            "against": 4.625
           },
           "corners": {
-            "for": 4.5714,
-            "against": 4.0
+            "for": 4.5,
+            "against": 4.125
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 1.375,
-          "against": 1.375
+          "for": 1.2941,
+          "against": 1.3529
         },
         "xg": {
-          "for": 1.6994,
-          "against": 1.2475
+          "for": 1.6788,
+          "against": 1.26
         },
         "shots": {
-          "for": 15.5625,
-          "against": 10.6875
+          "for": 15.2941,
+          "against": 10.8824
         },
         "shots_on_target": {
-          "for": 5.3125,
-          "against": 3.5625
+          "for": 5.1765,
+          "against": 3.5882
         },
         "corners": {
-          "for": 5.625,
-          "against": 3.875
+          "for": 5.5294,
+          "against": 3.9412
         }
       }
     },
     "180": {
       "id": 180,
       "name": "Brighton &amp; Hove Albion",
-      "played": 16,
+      "played": 17,
       "home_played": 8,
-      "away_played": 8,
+      "away_played": 9,
       "totals": {
         "goals": {
-          "for": 32,
+          "for": 36,
           "against": 11
         },
         "xg": {
-          "for": 30.65,
-          "against": 19.280000000000005
+          "for": 32.9,
+          "against": 20.000000000000004
         },
         "shots": {
-          "for": 284,
-          "against": 175
+          "for": 305,
+          "against": 179
         },
         "shots_on_target": {
-          "for": 88,
-          "against": 53
+          "for": 96,
+          "against": 56
         },
         "corners": {
-          "for": 82,
-          "against": 71
+          "for": 93,
+          "against": 75
         }
       },
       "home": {
@@ -2111,147 +2111,147 @@
         }
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
-            "for": 11,
+            "for": 15,
             "against": 8
           },
           "xg": {
-            "for": 12.930000000000001,
-            "against": 12.43
+            "for": 15.180000000000001,
+            "against": 13.15
           },
           "shots": {
-            "for": 120,
-            "against": 115
+            "for": 141,
+            "against": 119
           },
           "shots_on_target": {
-            "for": 33,
-            "against": 36
+            "for": 41,
+            "against": 39
           },
           "corners": {
-            "for": 34,
-            "against": 37
+            "for": 45,
+            "against": 41
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.375,
-            "against": 1.0
+            "for": 1.6667,
+            "against": 0.8889
           },
           "xg": {
-            "for": 1.6163,
-            "against": 1.5537
+            "for": 1.6867,
+            "against": 1.4611
           },
           "shots": {
-            "for": 15.0,
-            "against": 14.375
+            "for": 15.6667,
+            "against": 13.2222
           },
           "shots_on_target": {
-            "for": 4.125,
-            "against": 4.5
+            "for": 4.5556,
+            "against": 4.3333
           },
           "corners": {
-            "for": 4.25,
-            "against": 4.625
+            "for": 5.0,
+            "against": 4.5556
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 2.0,
-          "against": 0.6875
+          "for": 2.1176,
+          "against": 0.6471
         },
         "xg": {
-          "for": 1.9156,
-          "against": 1.205
+          "for": 1.9353,
+          "against": 1.1765
         },
         "shots": {
-          "for": 17.75,
-          "against": 10.9375
+          "for": 17.9412,
+          "against": 10.5294
         },
         "shots_on_target": {
-          "for": 5.5,
-          "against": 3.3125
+          "for": 5.6471,
+          "against": 3.2941
         },
         "corners": {
-          "for": 5.125,
-          "against": 4.4375
+          "for": 5.4706,
+          "against": 4.4118
         }
       }
     },
     "142": {
       "id": 142,
       "name": "Aston Villa",
-      "played": 16,
-      "home_played": 8,
+      "played": 17,
+      "home_played": 9,
       "away_played": 8,
       "totals": {
         "goals": {
-          "for": 29,
+          "for": 31,
           "against": 23
         },
         "xg": {
-          "for": 23.9,
-          "against": 26.350000000000005
+          "for": 25.81,
+          "against": 27.490000000000006
         },
         "shots": {
-          "for": 220,
-          "against": 238
+          "for": 239,
+          "against": 247
         },
         "shots_on_target": {
-          "for": 70,
-          "against": 69
+          "for": 76,
+          "against": 73
         },
         "corners": {
-          "for": 75,
-          "against": 76
+          "for": 80,
+          "against": 81
         }
       },
       "home": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
-            "for": 11,
+            "for": 13,
             "against": 11
           },
           "xg": {
-            "for": 12.629999999999999,
-            "against": 11.210000000000003
+            "for": 14.54,
+            "against": 12.350000000000003
           },
           "shots": {
-            "for": 113,
-            "against": 98
+            "for": 132,
+            "against": 107
           },
           "shots_on_target": {
-            "for": 35,
-            "against": 33
+            "for": 41,
+            "against": 37
           },
           "corners": {
-            "for": 49,
-            "against": 29
+            "for": 54,
+            "against": 34
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.375,
-            "against": 1.375
+            "for": 1.4444,
+            "against": 1.2222
           },
           "xg": {
-            "for": 1.5787,
-            "against": 1.4013
+            "for": 1.6156,
+            "against": 1.3722
           },
           "shots": {
-            "for": 14.125,
-            "against": 12.25
+            "for": 14.6667,
+            "against": 11.8889
           },
           "shots_on_target": {
-            "for": 4.375,
-            "against": 4.125
+            "for": 4.5556,
+            "against": 4.1111
           },
           "corners": {
-            "for": 6.125,
-            "against": 3.625
+            "for": 6.0,
+            "against": 3.7778
           }
         }
       },
@@ -2304,98 +2304,98 @@
       },
       "per_match": {
         "goals": {
-          "for": 1.8125,
-          "against": 1.4375
+          "for": 1.8235,
+          "against": 1.3529
         },
         "xg": {
-          "for": 1.4937,
-          "against": 1.6469
+          "for": 1.5182,
+          "against": 1.6171
         },
         "shots": {
-          "for": 13.75,
-          "against": 14.875
+          "for": 14.0588,
+          "against": 14.5294
         },
         "shots_on_target": {
-          "for": 4.375,
-          "against": 4.3125
+          "for": 4.4706,
+          "against": 4.2941
         },
         "corners": {
-          "for": 4.6875,
-          "against": 4.75
+          "for": 4.7059,
+          "against": 4.7647
         }
       }
     },
     "141": {
       "id": 141,
       "name": "Newcastle United",
-      "played": 16,
-      "home_played": 8,
+      "played": 17,
+      "home_played": 9,
       "away_played": 8,
       "totals": {
         "goals": {
-          "for": 25,
-          "against": 21
+          "for": 26,
+          "against": 23
         },
         "xg": {
-          "for": 22.369999999999997,
-          "against": 26.58
+          "for": 23.919999999999998,
+          "against": 28.069999999999997
         },
         "shots": {
-          "for": 201,
-          "against": 251
+          "for": 213,
+          "against": 263
         },
         "shots_on_target": {
-          "for": 60,
-          "against": 74
+          "for": 65,
+          "against": 80
         },
         "corners": {
-          "for": 86,
-          "against": 69
+          "for": 92,
+          "against": 73
         }
       },
       "home": {
-        "played": 8,
+        "played": 9,
         "totals": {
           "goals": {
-            "for": 10,
-            "against": 11
+            "for": 11,
+            "against": 13
           },
           "xg": {
-            "for": 11.23,
-            "against": 13.0
+            "for": 12.780000000000001,
+            "against": 14.49
           },
           "shots": {
-            "for": 108,
-            "against": 127
+            "for": 120,
+            "against": 139
           },
           "shots_on_target": {
-            "for": 25,
-            "against": 34
+            "for": 30,
+            "against": 40
           },
           "corners": {
-            "for": 44,
-            "against": 32
+            "for": 50,
+            "against": 36
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.25,
-            "against": 1.375
+            "for": 1.2222,
+            "against": 1.4444
           },
           "xg": {
-            "for": 1.4038,
-            "against": 1.625
+            "for": 1.42,
+            "against": 1.61
           },
           "shots": {
-            "for": 13.5,
-            "against": 15.875
+            "for": 13.3333,
+            "against": 15.4444
           },
           "shots_on_target": {
-            "for": 3.125,
-            "against": 4.25
+            "for": 3.3333,
+            "against": 4.4444
           },
           "corners": {
-            "for": 5.5,
+            "for": 5.5556,
             "against": 4.0
           }
         }
@@ -2449,53 +2449,53 @@
       },
       "per_match": {
         "goals": {
-          "for": 1.5625,
-          "against": 1.3125
+          "for": 1.5294,
+          "against": 1.3529
         },
         "xg": {
-          "for": 1.3981,
-          "against": 1.6612
+          "for": 1.4071,
+          "against": 1.6512
         },
         "shots": {
-          "for": 12.5625,
-          "against": 15.6875
+          "for": 12.5294,
+          "against": 15.4706
         },
         "shots_on_target": {
-          "for": 3.75,
-          "against": 4.625
+          "for": 3.8235,
+          "against": 4.7059
         },
         "corners": {
-          "for": 5.375,
-          "against": 4.3125
+          "for": 5.4118,
+          "against": 4.2941
         }
       }
     },
     "135": {
       "id": 135,
       "name": "Liverpool",
-      "played": 16,
+      "played": 17,
       "home_played": 9,
-      "away_played": 7,
+      "away_played": 8,
       "totals": {
         "goals": {
-          "for": 23,
-          "against": 16
+          "for": 24,
+          "against": 17
         },
         "xg": {
-          "for": 30.719999999999995,
-          "against": 23.240000000000002
+          "for": 33.19,
+          "against": 24.44
         },
         "shots": {
-          "for": 284,
-          "against": 216
+          "for": 305,
+          "against": 227
         },
         "shots_on_target": {
-          "for": 84,
-          "against": 63
+          "for": 91,
+          "against": 66
         },
         "corners": {
-          "for": 106,
-          "against": 68
+          "for": 114,
+          "against": 70
         }
       },
       "home": {
@@ -2546,147 +2546,147 @@
         }
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
-            "for": 11,
-            "against": 8
+            "for": 12,
+            "against": 9
           },
           "xg": {
-            "for": 12.549999999999999,
-            "against": 11.11
+            "for": 15.02,
+            "against": 12.309999999999999
           },
           "shots": {
-            "for": 120,
-            "against": 102
+            "for": 141,
+            "against": 113
           },
           "shots_on_target": {
-            "for": 35,
-            "against": 34
+            "for": 42,
+            "against": 37
           },
           "corners": {
-            "for": 41,
-            "against": 28
+            "for": 49,
+            "against": 30
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.5714,
-            "against": 1.1429
+            "for": 1.5,
+            "against": 1.125
           },
           "xg": {
-            "for": 1.7929,
-            "against": 1.5871
+            "for": 1.8775,
+            "against": 1.5387
           },
           "shots": {
-            "for": 17.1429,
-            "against": 14.5714
+            "for": 17.625,
+            "against": 14.125
           },
           "shots_on_target": {
-            "for": 5.0,
-            "against": 4.8571
+            "for": 5.25,
+            "against": 4.625
           },
           "corners": {
-            "for": 5.8571,
-            "against": 4.0
+            "for": 6.125,
+            "against": 3.75
           }
         }
       },
       "per_match": {
         "goals": {
-          "for": 1.4375,
+          "for": 1.4118,
           "against": 1.0
         },
         "xg": {
-          "for": 1.92,
-          "against": 1.4525
+          "for": 1.9524,
+          "against": 1.4376
         },
         "shots": {
-          "for": 17.75,
-          "against": 13.5
+          "for": 17.9412,
+          "against": 13.3529
         },
         "shots_on_target": {
-          "for": 5.25,
-          "against": 3.9375
+          "for": 5.3529,
+          "against": 3.8824
         },
         "corners": {
-          "for": 6.625,
-          "against": 4.25
+          "for": 6.7059,
+          "against": 4.1176
         }
       }
     },
     "146": {
       "id": 146,
       "name": "Fulham",
-      "played": 16,
-      "home_played": 7,
+      "played": 17,
+      "home_played": 8,
       "away_played": 9,
       "totals": {
         "goals": {
           "for": 15,
-          "against": 23
+          "against": 27
         },
         "xg": {
-          "for": 23.87,
-          "against": 24.569999999999993
+          "for": 24.59,
+          "against": 26.819999999999993
         },
         "shots": {
-          "for": 204,
-          "against": 223
+          "for": 208,
+          "against": 244
         },
         "shots_on_target": {
-          "for": 74,
-          "against": 66
+          "for": 77,
+          "against": 74
         },
         "corners": {
-          "for": 83,
-          "against": 77
+          "for": 87,
+          "against": 88
         }
       },
       "home": {
-        "played": 7,
+        "played": 8,
         "totals": {
           "goals": {
             "for": 8,
-            "against": 12
+            "against": 16
           },
           "xg": {
-            "for": 12.719999999999999,
-            "against": 10.42
+            "for": 13.44,
+            "against": 12.67
           },
           "shots": {
-            "for": 111,
-            "against": 95
+            "for": 115,
+            "against": 116
           },
           "shots_on_target": {
-            "for": 40,
-            "against": 32
+            "for": 43,
+            "against": 40
           },
           "corners": {
-            "for": 40,
-            "against": 27
+            "for": 44,
+            "against": 38
           }
         },
         "per_match": {
           "goals": {
-            "for": 1.1429,
-            "against": 1.7143
+            "for": 1.0,
+            "against": 2.0
           },
           "xg": {
-            "for": 1.8171,
-            "against": 1.4886
+            "for": 1.68,
+            "against": 1.5837
           },
           "shots": {
-            "for": 15.8571,
-            "against": 13.5714
+            "for": 14.375,
+            "against": 14.5
           },
           "shots_on_target": {
-            "for": 5.7143,
-            "against": 4.5714
+            "for": 5.375,
+            "against": 5.0
           },
           "corners": {
-            "for": 5.7143,
-            "against": 3.8571
+            "for": 5.5,
+            "against": 4.75
           }
         }
       },
@@ -2739,24 +2739,24 @@
       },
       "per_match": {
         "goals": {
-          "for": 0.9375,
-          "against": 1.4375
+          "for": 0.8824,
+          "against": 1.5882
         },
         "xg": {
-          "for": 1.4919,
-          "against": 1.5356
+          "for": 1.4465,
+          "against": 1.5776
         },
         "shots": {
-          "for": 12.75,
-          "against": 13.9375
+          "for": 12.2353,
+          "against": 14.3529
         },
         "shots_on_target": {
-          "for": 4.625,
-          "against": 4.125
+          "for": 4.5294,
+          "against": 4.3529
         },
         "corners": {
-          "for": 5.1875,
-          "against": 4.8125
+          "for": 5.1176,
+          "against": 5.1765
         }
       }
     },
