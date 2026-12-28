@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2026-12-27T12:12:07.462456+00:00",
+  "updated_at": "2026-12-28T14:55:18.401032+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -5342,6 +5342,102 @@
         "corners": [
           6,
           4
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "1011480734": {
+      "id": 1011480734,
+      "date": "2026-12-27 14:00:00",
+      "home_id": 209,
+      "away_id": 136,
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "goals": [
+        1,
+        3
+      ],
+      "stats": {
+        "xg": [
+          1.28,
+          1.32
+        ],
+        "shots": [
+          11,
+          13
+        ],
+        "shots_on_target": [
+          4,
+          4
+        ],
+        "corners": [
+          5,
+          1
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "740745776": {
+      "id": 740745776,
+      "date": "2026-12-27 16:30:00",
+      "home_id": 133,
+      "away_id": 182,
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "goals": [
+        2,
+        0
+      ],
+      "stats": {
+        "xg": [
+          1.75,
+          1.48
+        ],
+        "shots": [
+          16,
+          13
+        ],
+        "shots_on_target": [
+          3,
+          4
+        ],
+        "corners": [
+          7,
+          2
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "730772414": {
+      "id": 730772414,
+      "date": "2026-12-27 19:00:00",
+      "home_id": 127,
+      "away_id": 57,
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "goals": [
+        1,
+        1
+      ],
+      "stats": {
+        "xg": [
+          0.69,
+          1.58
+        ],
+        "shots": [
+          6,
+          9
+        ],
+        "shots_on_target": [
+          1,
+          7
+        ],
+        "corners": [
+          1,
+          9
         ]
       },
       "source": "footballdata.io",
