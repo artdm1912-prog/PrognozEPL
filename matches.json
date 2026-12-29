@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:55:19.600062+00:00",
+  "updated_at": "2026-12-29T14:03:16.993030+00:00",
   "season": "2026/27",
   "league": "АПЛ",
   "source": "https://api.football-data.org/v4/competitions/PL/matches",
@@ -7,42 +7,6 @@
   "statistics_verified": false,
   "note": "Real schedule/scores only. xG, shots, corners and injury reports are NOT retrieved.",
   "matches": [
-    {
-      "id": 560703,
-      "date": "2026-12-27T16:30:00Z",
-      "home": "Man United",
-      "away": "Nottingham",
-      "home_id": 66,
-      "away_id": 351,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 17,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        2,
-        0
-      ]
-    },
-    {
-      "id": 560704,
-      "date": "2026-12-27T19:00:00Z",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "home_id": 354,
-      "away_id": 57,
-      "league": "АПЛ",
-      "season": "2026/27",
-      "status": "FINISHED",
-      "matchday": 17,
-      "source": "football-data.org",
-      "statistics_verified": false,
-      "actual": [
-        1,
-        1
-      ]
-    },
     {
       "id": 560716,
       "date": "2026-12-29T19:30:00Z",
@@ -428,6 +392,34 @@
       "away": "Coventry City",
       "home_id": 349,
       "away_id": 1076,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 20,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560733,
+      "date": "2027-01-06T20:15:00Z",
+      "home": "Leeds United",
+      "away": "Man City",
+      "home_id": 341,
+      "away_id": 65,
+      "league": "АПЛ",
+      "season": "2026/27",
+      "status": "TIMED",
+      "matchday": 20,
+      "source": "football-data.org",
+      "statistics_verified": false
+    },
+    {
+      "id": 560734,
+      "date": "2027-01-07T20:00:00Z",
+      "home": "Man United",
+      "away": "Newcastle",
+      "home_id": 66,
+      "away_id": 67,
       "league": "АПЛ",
       "season": "2026/27",
       "status": "TIMED",
