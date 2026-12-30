@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2026-12-29T14:03:15.859877+00:00",
+  "updated_at": "2026-12-30T13:14:57.953242+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -5438,6 +5438,102 @@
         "corners": [
           1,
           9
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "3714516866": {
+      "id": 3714516866,
+      "date": "2026-12-29 19:30:00",
+      "home_id": 86,
+      "away_id": 180,
+      "home": "Tottenham Hotspur",
+      "away": "Brighton &amp; Hove Albion",
+      "goals": [
+        1,
+        1
+      ],
+      "stats": {
+        "xg": [
+          1.21,
+          1.6
+        ],
+        "shots": [
+          11,
+          15
+        ],
+        "shots_on_target": [
+          3,
+          5
+        ],
+        "corners": [
+          3,
+          4
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "3714516878": {
+      "id": 3714516878,
+      "date": "2026-12-29 19:30:00",
+      "home_id": 134,
+      "away_id": 193,
+      "home": "Hull City",
+      "away": "Leeds United",
+      "goals": [
+        0,
+        5
+      ],
+      "stats": {
+        "xg": [
+          0.41,
+          1.77
+        ],
+        "shots": [
+          2,
+          15
+        ],
+        "shots_on_target": [
+          2,
+          6
+        ],
+        "corners": [
+          2,
+          7
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "3714516972": {
+      "id": 3714516972,
+      "date": "2026-12-29 20:15:00",
+      "home_id": 128,
+      "away_id": 87,
+      "home": "Everton",
+      "away": "Manchester City",
+      "goals": [
+        0,
+        0
+      ],
+      "stats": {
+        "xg": [
+          1.27,
+          1.06
+        ],
+        "shots": [
+          11,
+          9
+        ],
+        "shots_on_target": [
+          3,
+          1
+        ],
+        "corners": [
+          4,
+          4
         ]
       },
       "source": "footballdata.io",
