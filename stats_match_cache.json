@@ -1,7 +1,7 @@
 {
   "season_id": 103535,
   "league_id": 15,
-  "updated_at": "2027-01-01T14:00:18.224403+00:00",
+  "updated_at": "2027-01-02T12:41:47.382615+00:00",
   "matches": {
     "740533372": {
       "id": 740533372,
@@ -5758,6 +5758,38 @@
         "corners": [
           9,
           5
+        ]
+      },
+      "source": "footballdata.io",
+      "season": "2026/27"
+    },
+    "3714516970": {
+      "id": 3714516970,
+      "date": "2027-01-01 20:00:00",
+      "home_id": 193,
+      "away_id": 128,
+      "home": "Leeds United",
+      "away": "Everton",
+      "goals": [
+        3,
+        1
+      ],
+      "stats": {
+        "xg": [
+          1.77,
+          0.83
+        ],
+        "shots": [
+          14,
+          8
+        ],
+        "shots_on_target": [
+          6,
+          2
+        ],
+        "corners": [
+          9,
+          1
         ]
       },
       "source": "footballdata.io",
